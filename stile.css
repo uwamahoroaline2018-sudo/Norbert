@@ -128,10 +128,6 @@ button{
 	color: white; 
 }
 
-button:hover{
-	background-color: #BBBCCC solid;
-	animation: blink 1s infinite;
-}
 
 
 .logos{
@@ -274,7 +270,7 @@ button:hover{
 	position: relative;
 	width: 200%;
 	max-width: 800px;
-	height: 405px;
+	height: 505px;
 	overflow: hidden;
 	border-radius: 10px;
 	margin-top: 50px;
