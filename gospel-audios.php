@@ -174,10 +174,10 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
    <div class="m-row">
      <img src="_N32.jpg">
      <div style="flex: 1; overflow: hidden;">
-       <b>Mana_Nduburira_(194_Gushimisha)_by_PaPi_Clever.mp3</b><small>&lt;unknown&gt;</small>
+       <b>Ndashaka kugukorera.mp3</b><small>&lt;unknown&gt;</small>
      </div>
      <button class="m-btn" onclick="playMe(6)" id="btn6">▶</button>
-     <audio id="aud6" src="Mana_Nduburira_(194_Gushimisha)_by_PaPi_Clever_(Official_Audio_2018)(360p).m4a"></audio>
+     <audio id="aud6" src="Ndashaka kugukorera.mp3"></audio>
    </div>
 
    <div class="m-row">
