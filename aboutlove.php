@@ -132,13 +132,23 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
   </div>
 
   <div class="slidde" id="s3">
-    <img src="_N24.jpg">
+    <img src="_N45.png">
     <a href="#s2" class="arrow left">◀️</a>
     <a href="#s4" class="arrow right">▶️</a>
   </div>
   <div class="slidde" id="s4">
     <img src="_N25.jpg">
     <a href="#s3" class="arrow left">◀️</a>
+    <a href="#s5" class="arrow right">▶️</a>
+  </div>
+  <div class="slidde" id="s5">
+    <img src="_N46.png">
+    <a href="#s4" class="arrow left">◀️</a>
+    <a href="#s6" class="arrow right">▶️</a>
+  </div>
+  <div class="slidde" id="s6">
+    <img src="_N43.png">
+    <a href="#s5" class="arrow left">◀️</a>
     <a href="#s1" class="arrow right">▶️</a>
   </div>
   
