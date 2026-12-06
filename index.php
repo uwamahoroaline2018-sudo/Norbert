@@ -95,11 +95,11 @@ $_SESSION['entered'] = true;
   </div>
     <div class="lagos">
 
-    <h2 style="animation: blink 1s infinite;">N</h2><br><br>
-    <h2 style="animation: blink 1s infinite;">O</h2><br><br>
-    <h2 style="animation: blink 1s infinite;">B</h2><br><br>
-    <h2 style="animation: blink 1s infinite;">L</h2><br><br>
-    <h2 style="animation: blink 1s infinite;">E</h2><br><br>
+    <h2 style="animation: blink 1s infinite;color: blue;">N</h2><br><br>
+    <h2 style="animation: blink 1s infinite;color: blue;">O</h2><br><br>
+    <h2 style="animation: blink 1s infinite;color: yellow;">B</h2><br><br>
+    <h2 style="animation: blink 1s infinite;color: green;">L</h2><br><br>
+    <h2 style="animation: blink 1s infinite;color: green;">E</h2><br><br>
 
 
     
