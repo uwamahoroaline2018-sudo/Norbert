@@ -347,7 +347,7 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
     if(pass == "Noble123@!"){
       window.location.href = "aboutlove.php";
     }else{
-      alert("Wrong Password Call NORBERT at 0787164564");
+      alert("Wrong Password Call Norbert at 0787164564 to authorize you");
       window.location.href = "Location: index.php";
     }
   } 
