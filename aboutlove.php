@@ -119,39 +119,53 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
 <div class="slidder">
 
   <div class="slidde" id="s1">
-    <img src="_N24.jpg">
+    <img src="_N50.png">
     <a href="#s31" class="arrow left">◀️</a>
     <a href="#s2" class="arrow right">▶️</a>
 
   </div>
 
   <div class="slidde" id="s2">
-    <img src="_N23.jpg">
+    <img src="_N20.jpg">
     <a href="#s1" class="arrow left">◀️</a>
     <a href="#s3" class="arrow right">▶️</a>
   </div>
 
   <div class="slidde" id="s3">
-    <img src="_N45.png">
+    <img src="_N51.png">
     <a href="#s2" class="arrow left">◀️</a>
     <a href="#s4" class="arrow right">▶️</a>
   </div>
   <div class="slidde" id="s4">
-    <img src="_N25.jpg">
+    <img src="_N52.jpg">
     <a href="#s3" class="arrow left">◀️</a>
     <a href="#s5" class="arrow right">▶️</a>
   </div>
   <div class="slidde" id="s5">
-    <img src="_N46.png">
+    <img src="_N53.png">
     <a href="#s4" class="arrow left">◀️</a>
     <a href="#s6" class="arrow right">▶️</a>
   </div>
   <div class="slidde" id="s6">
-    <img src="_N33.jpg">
+    <img src="_N54.jpg">
     <a href="#s5" class="arrow left">◀️</a>
+    <a href="#s7" class="arrow right">▶️</a>
+  </div>
+  <div class="slidde" id="s7">
+    <img src="_N55.jpg">
+    <a href="#s6" class="arrow left">◀️</a>
+    <a href="#s8" class="arrow right">▶️</a>
+  </div>
+  <div class="slidde" id="s8">
+    <img src="_N56.jpg">
+    <a href="#s7" class="arrow left">◀️</a>
+    <a href="#s9" class="arrow right">▶️</a>
+  </div>
+  <div class="slidde" id="s9">
+    <img src="_N57.png">
+    <a href="#s8" class="arrow left">◀️</a>
     <a href="#s1" class="arrow right">▶️</a>
   </div>
-  
 </div>
 
 </div>
