@@ -162,7 +162,7 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
     <a href="#s9" class="arrow right">▶️</a>
   </div>
   <div class="slidde" id="s9">
-    <img src="_N511.JPG">
+    <img src="_N511.jpg">
     <a href="#s8" class="arrow left">◀️</a>
     <a href="#s1" class="arrow right">▶️</a>
   </div>
