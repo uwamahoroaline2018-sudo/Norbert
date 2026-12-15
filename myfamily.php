@@ -47,9 +47,9 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
     📖 BIBLE 
     </a>
     </li><li><div class="v-linee"></div></li>
-     <li><a><button onclick="unlockmylove()" style="padding: 5px 5px;border-radius: 7px;border: none;font-weight: bold;font-style: italic;cursor: pointer;">
+     <li><a  onclick="unlockmylove()" style="padding: 5px 5px;border-radius: 7px;border: none;font-weight: bold;font-style: italic;cursor: pointer;">
      MY LOVE 💓
-    </button></a>
+    </a>
     </li><li><div class="v-linee"></div></li>
      <li><a href="myfamily.php" style="padding: 5px 5px;border-radius: 7px;border: none;font-weight: bold;font-style: italic;cursor: pointer;">
     FAMILY 👨‍👨‍👦 
@@ -193,7 +193,7 @@ if(!isset($_SESSION['entered']) || $_SESSION['entered'] !== true){
     if(pass == "Noble123@!"){
       window.location.href = "aboutlove.php";
     }else{
-      alert("Wrong Password Call Norbert at 0787164564 to authorize you");
+      alert("Invalid or Empty input ! Call Norbert at 0787164564 to authorize you");
       window.location.href = "Location: index.php";
     }
   } 
